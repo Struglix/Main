@@ -1,0 +1,2 @@
+--[[Struglix Lz6]]
+loadstring(game:HttpGet("https://pastefy.app/VwNMz4O9/raw"))()
