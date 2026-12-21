@@ -1,2 +1,0 @@
---[[lz6]]
-loadstring(game:HttpGet("https://pastefy.app/WtIpTQrh/raw"))()
